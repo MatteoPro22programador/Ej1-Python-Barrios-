@@ -1,0 +1,1 @@
+print('Tu nombre es: ',input('escribe tu nombre:'))

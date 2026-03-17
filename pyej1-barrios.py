@@ -1,0 +1,1 @@
+print('lo que escribiste fue: ',input('escribe lo que quieras:'))
